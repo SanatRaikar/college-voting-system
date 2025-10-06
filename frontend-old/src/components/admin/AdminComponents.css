@@ -1,0 +1,96 @@
+/* Form Modal */
+.form-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.form-content {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+/* Results Chart */
+.results-chart {
+  margin: 20px 0;
+}
+
+.chart-container {
+  margin-top: 15px;
+}
+
+.chart-bar {
+  margin-bottom: 15px;
+}
+
+.bar-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.candidate-name {
+  font-weight: 600;
+}
+
+.vote-count {
+  color: #666;
+}
+
+.bar-container {
+  background: #f0f0f0;
+  border-radius: 5px;
+  height: 30px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  background: #007bff;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 10px;
+  transition: width 0.3s ease;
+  min-width: fit-content;
+}
+
+.percentage {
+  color: white;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+/* Candidate photo in tables */
+.candidate-photo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.candidate-info {
+  display: flex;
+  align-items: center;
+}
